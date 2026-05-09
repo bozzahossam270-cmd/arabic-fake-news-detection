@@ -1,12 +1,11 @@
 import re
 import pandas as pd
 import streamlit as st
-
 from sklearn.model_selection import train_test_split
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score
-
+#ahmed hossam
 
 # Page settings
 st.set_page_config(page_title="Arabic Fake News Detection", page_icon="📰")
@@ -195,3 +194,8 @@ if st.button(predict_text):
             st.success("Prediction: Real News")
         else:
             st.error("Prediction: Fake News")
+
+            #streamlit run app.py
+            #git add .
+            #git commit -m "update code"
+            #git push
